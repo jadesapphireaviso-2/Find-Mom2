@@ -72,5 +72,3 @@ This project was a hands-on exploration of:
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
-
-*Made with ❤️ and a little bit of adoptee angst.*
